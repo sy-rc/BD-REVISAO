@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revisão Banco de Dados</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css">
+     <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <!-- Navegação Bootstrap Responsiva -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="bi bi-database"></i> Revisão BD
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav me-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active-nav" href="#" data-page="home">
+                            <i class="bi bi-house-door"></i> Início
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="concepts">
+                            <i class="bi bi-book"></i> Conceitos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="examples">
+                            <i class="bi bi-code-slash"></i> Exemplos
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="mysql">
+                            <i class="bi bi-terminal"></i> MySQL
+                        </a>
+                    </li>
+                      <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="details">
+                            <i class="bi bi-info-circle"></i> Detalhes
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#" data-page="flashcards">
+                            <i class="bi bi-card-checklist"></i> Flashcards
+                        </a>
+                    </li>
+                </ul>
+                <span class="navbar-text d-none d-lg-block">
+                   Espero que ajude nos estudos!
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Página Inicial -->
+    <section id="home" class="page-section active container mt-4">
+        <div class="hero-section text-center">
+            <h1 class="display-4">Revisão de Banco de Dados</h1>
+            <p>Baseado nos slides do Prof. Borgonove</p>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <div class="concept-card p-4">
+                    <div class="text-center mb-3">
+                        <i class="bi bi-book text-primary" style="font-size: 2.5rem;"></i>
+                    </div>
+                    <h5 class="text-center">Conceitos Fundamentais</h5>
+                    <p>Modelagem de dados, entidades, atributos, relacionamentos, cardinalidade e normalização.</p>
+                    <a href="#" class="btn btn-outline-primary w-100" data-page="concepts">Acessar Conceitos</a>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="concept-card p-4">
+                    <div class="text-center mb-3">
+                        <i class="bi bi-code-square text-success" style="font-size: 2.5rem;"></i>
+                    </div>
+                    <h5 class="text-center">Exemplos Práticos</h5>
+                    <p>Exemplos de modelagem, consultas SQL e situações do mundo real para fixação do conteúdo.</p>
+                    <a href="#" class="btn btn-outline-success w-100" data-page="examples">Ver Exemplos</a>
+                </div>
+            </div>
+            
+            <div class="col-md-4 mb-4">
+                <div class="concept-card p-4">
+                    <div class="text-center mb-3">
+                        <i class="bi bi-terminal text-warning" style="font-size: 2.5rem;"></i>
+                    </div>
+                    <h5 class="text-center">Comandos MySQL</h5>
+                    <p>Principais comandos DDL, DML, DQL, DCL e TCL com exemplos práticos de uso.</p>
+                    <a href="#" class="btn btn-outline-warning w-100" data-page="mysql">Ver Comandos</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12">
+                <div class="concept-card p-4">
+                    <h4 class="text-center mb-3">Flashcards Interativos</h4>
+                    <p>Revise os principais conceitos com flashcards animados. Clique no cartão para ver a resposta e navegue entre as questões.</p>
+                    <div class="text-center">
+                        <a href="#" class="btn btn-primary" data-page="flashcards">
+                            <i class="bi bi-card-checklist"></i> Acessar Flashcards
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-4">
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-lightbulb text-info"></i> Dicas para a Prova</h5>
+                    <ul>
+                        <li>Entenda bem os conceitos de chave primária e estrangeira</li>
+                        <li>Pratique a escrita de consultas SQL com JOINs</li>
+                        <li>Revise as formas normais (1FN, 2FN, 3FN)</li>
+                        <li>Compreenda os tipos de relacionamento (1:1, 1:N, N:N)</li>
+                        <li>Estude os comandos DDL e DML do MySQL</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-clock-history text-danger"></i> Cronograma de Estudo</h5>
+                    <p>Para maximizar seu tempo de estudo antes da prova:</p>
+                    <ol>
+                        <li>Revisar conceitos fundamentais (1h)</li>
+                        <li>Praticar comandos SQL (1h)</li>
+                        <li>Resolver exemplos práticos (1h)</li>
+                        <li>Revisar com flashcards (30min)</li>
+                        <li>Resolver exercícios dos slides (1h)</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de Conceitos -->
+    <section id="concepts" class="page-section container mt-4">
+        <h2 class="section-title">Conceitos de Banco de Dados</h2>
+        
+        <div class="row">
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-box"></i> Entidades</h5>
+                    <p>Objetos ou conceitos do mundo real com existência independente e atributos distintos.</p>
+                    <div class="mt-3">
+                        <span class="tag">Entidade Forte</span>
+                        <span class="tag">Entidade Fraca</span>
+                        <span class="tag">Entidade Associativa</span>
+                    </div>
+                    <div class="important-note mt-3">
+                        <strong>Exemplo:</strong> Cliente, Produto, Venda, Funcionário.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-card-text"></i> Atributos</h5>
+                    <p>Características que descrevem cada entidade dentro do domínio.</p>
+                    <div class="mt-3">
+                        <span class="tag">Simples</span>
+                        <span class="tag">Composto</span>
+                        <span class="tag">Multivalorado</span>
+                        <span class="tag">Derivado</span>
+                    </div>
+                    <div class="important-note mt-3">
+                        <strong>Exemplo:</strong> Nome, CPF, Data de Nascimento, Endereço.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-arrow-left-right"></i> Relacionamentos</h5>
+                    <p>Associações entre instâncias de entidades devido a regras de negócio.</p>
+                    <div class="mt-3">
+                        <span class="tag">1:1</span>
+                        <span class="tag">1:N</span>
+                        <span class="tag">N:N</span>
+                        <span class="tag">Auto-relacionamento</span>
+                    </div>
+                    <div class="important-note mt-3">
+                        <strong>Exemplo:</strong> "Cliente realiza Pedido", "Funcionário trabalha em Departamento".
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-123"></i> Cardinalidade</h5>
+                    <p>Número máximo de instâncias de uma entidade que podem se relacionar com instâncias de outra entidade.</p>
+                    <ul class="mt-3">
+                        <li><strong>1:1</strong> - Um para Um</li>
+                        <li><strong>1:N</strong> - Um para Muitos</li>
+                        <li><strong>N:1</strong> - Muitos para Um</li>
+                        <li><strong>N:N</strong> - Muitos para Muitos</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-key"></i> Chaves</h5>
+                    <p>Atributos que identificam unicamente uma entidade ou estabelecem relações entre entidades.</p>
+                    <div class="mt-3">
+                        <span class="tag">Chave Primária (PK)</span>
+                        <span class="tag">Chave Estrangeira (FK)</span>
+                        <span class="tag">Chave Candidata</span>
+                        <span class="tag">Chave Composta</span>
+                    </div>
+                    <div class="important-note mt-3">
+                        A chave estrangeira garante a integridade referencial entre tabelas.
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-lg-4 col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-filter-square"></i> Normalização</h5>
+                    <p>Processo de organização de dados para reduzir redundância e evitar anomalias.</p>
+                    <div class="mt-3">
+                        <span class="tag">1FN - Primeira Forma Normal</span>
+                        <span class="tag">2FN - Segunda Forma Normal</span>
+                        <span class="tag">3FN - Terceira Forma Normal</span>
+                        <span class="tag">BCNF - Boyce-Codd</span>
+                    </div>
+                    <div class="important-note mt-3">
+                        A 3FN elimina dependências transitivas entre atributos não-chave.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="concept-card p-4 mb-4">
+            <h4>Modelos de Dados</h4>
+            <div class="row">
+                <div class="col-md-4">
+                    <h6>Modelo Conceitual</h6>
+                    <p>Representa as entidades, atributos e relacionamentos de forma abstrata, sem preocupação com implementação.</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Modelo Lógico</h6>
+                    <p>Define como os dados serão estruturados no banco de dados (tabelas, colunas, tipos de dados).</p>
+                </div>
+                <div class="col-md-4">
+                    <h6>Modelo Físico</h6>
+                    <p>Implementação concreta no SGBD, incluindo índices, particionamento e otimizações.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de Exemplos -->
+    <section id="examples" class="page-section container mt-4">
+        <h2 class="section-title">Exemplos Práticos</h2>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo 1: Sistema de Vendas</h5>
+                    <p>Modelagem de um sistema de vendas com as entidades Cliente, Produto e Venda.</p>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Entidades:</h6>
+                        <ul>
+                            <li><strong>Cliente</strong> (id_cliente, nome, email, telefone)</li>
+                            <li><strong>Produto</strong> (id_produto, nome, preço, estoque)</li>
+                            <li><strong>Venda</strong> (id_venda, data, id_cliente)</li>
+                            <li><strong>ItemVenda</strong> (id_item, id_venda, id_produto, quantidade)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Relacionamentos:</h6>
+                        <ul>
+                            <li>Cliente <strong>realiza</strong> Venda (1:N)</li>
+                            <li>Venda <strong>contém</strong> Produto (N:N, resolvido por ItemVenda)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo 2: Sistema Acadêmico</h5>
+                    <p>Modelagem de um sistema acadêmico com Aluno, Disciplina e Matrícula.</p>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Entidades:</h6>
+                        <ul>
+                            <li><strong>Aluno</strong> (id_aluno, nome, data_nascimento, curso)</li>
+                            <li><strong>Disciplina</strong> (id_disciplina, nome, carga_horaria)</li>
+                            <li><strong>Matrícula</strong> (id_matricula, id_aluno, id_disciplina, data, situacao)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Relacionamentos:</h6>
+                        <ul>
+                            <li>Aluno <strong>cursa</strong> Disciplina (N:N, resolvido por Matrícula)</li>
+                            <li>Matrícula tem atributos próprios: data e situação</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo 3: Consultas SQL Comuns</h5>
+                    
+                    <div class="code-example mt-3">
+                        <h6>Consulta com JOIN:</h6>
+                                            <pre><code>SELECT a.nome, d.nome, m.data
+                    FROM alunos a
+                    INNER JOIN matriculas m ON a.id_aluno = m.id_aluno
+                    INNER JOIN disciplinas d ON m.id_disciplina = d.id_disciplina
+                    WHERE d.carga_horaria > 60;</code></pre>
+                                        </div>
+                                        
+                                        <div class="code-example mt-3">
+                                            <h6>Consulta com GROUP BY e HAVING:</h6>
+                                            <pre><code>SELECT categoria, COUNT(*) as total_produtos, AVG(preco) as preco_medio
+                    FROM produtos
+                    GROUP BY categoria
+                    HAVING AVG(preco) > 1000
+                    ORDER BY total_produtos DESC;</code></pre>
+                                        </div>
+                                        
+                                        <div class="code-example mt-3">
+                                            <h6>Consulta com Subquery:</h6>
+                                            <pre><code>SELECT nome, salario
+                    FROM funcionarios
+                    WHERE salario > (SELECT AVG(salario) FROM funcionarios);</code></pre>
+                      </div>
+                 </div>
+             </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo 4: Normalização</h5>
+                    <p>Evolução de uma tabela não normalizada para a 3FN.</p>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Tabela não normalizada:</h6>
+                        <p><strong>Pedidos</strong> (id_pedido, data, id_cliente, nome_cliente, produto1, qtd1, produto2, qtd2, ...)</p>
+                        <p><em>Problema:</em> Atributos multivalorados (produto1, produto2, ...)</p>
+                    </div>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Após 1FN:</h6>
+                        <p><strong>Pedidos</strong> (id_pedido, data, id_cliente, nome_cliente)</p>
+                        <p><strong>ItensPedido</strong> (id_item, id_pedido, produto, quantidade)</p>
+                    </div>
+                    
+                    <div class="example-item mt-3">
+                        <h6>Após 2FN e 3FN:</h6>
+                        <p><strong>Clientes</strong> (id_cliente, nome_cliente, ...)</p>
+                        <p><strong>Pedidos</strong> (id_pedido, data, id_cliente)</p>
+                        <p><strong>Produtos</strong> (id_produto, nome, preço)</p>
+                        <p><strong>ItensPedido</strong> (id_item, id_pedido, id_produto, quantidade)</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo 5: Índices para Otimização</h5>
+                    <p>Criação de índices para melhorar performance de consultas frequentes.</p>
+                    
+                                <div class="code-example mt-3">
+                                    <h6>Índice simples:</h6>
+                                    <pre><code>-- Para consultas que filtram por categoria
+            CREATE INDEX idx_categoria ON produtos(categoria);</code></pre>
+                                </div>
+                                
+                                <div class="code-example mt-3">
+                                    <h6>Índice composto:</h6>
+                                    <pre><code>-- Para consultas que filtram por categoria e preço
+            CREATE INDEX idx_categoria_preco ON produtos(categoria, preco);</code></pre>
+                                </div>
+                                
+                                <div class="code-example mt-3">
+                                    <h6>Índice único:</h6>
+                                    <pre><code>-- Para garantir unicidade no CPF
+            CREATE UNIQUE INDEX idx_cpf_unique ON clientes(cpf);</code></pre>
+                                </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de MySQL -->
+    <section id="mysql" class="page-section container mt-4">
+        <h2 class="section-title">Comandos MySQL</h2>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-file-earmark-plus"></i> DDL - Data Definition Language</h5>
+                    <p>Comandos para definir a estrutura do banco de dados.</p>
+                    
+                    <div class="sql-command mt-3">
+                        <span class="keyword">CREATE DATABASE</span> nome_banco;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">CREATE TABLE</span> tabela (<br>
+                        &nbsp;&nbsp;id <span class="keyword">INT PRIMARY KEY AUTO_INCREMENT</span>,<br>
+                        &nbsp;&nbsp;nome <span class="keyword">VARCHAR</span>(100) <span class="keyword">NOT NULL</span>,<br>
+                        &nbsp;&nbsp;email <span class="keyword">VARCHAR</span>(100) <span class="keyword">UNIQUE</span>,<br>
+                        &nbsp;&nbsp;data_nasc <span class="keyword">DATE</span>,<br>
+                        &nbsp;&nbsp;ativo <span class="keyword">BOOLEAN DEFAULT</span> <span class="function">TRUE</span><br>
+                        );
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">ALTER TABLE</span> tabela <span class="keyword">ADD COLUMN</span> telefone <span class="keyword">VARCHAR</span>(15);
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">DROP TABLE</span> tabela;
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-pencil-square"></i> DML - Data Manipulation Language</h5>
+                    <p>Comandos para manipular dados nas tabelas.</p>
+                    
+                    <div class="sql-command mt-3">
+                        <span class="keyword">INSERT INTO</span> clientes (nome, email) <span class="keyword">VALUES</span> (<span class="string">'João Silva'</span>, <span class="string">'joao@email.com'</span>);
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">UPDATE</span> clientes <span class="keyword">SET</span> ativo = <span class="function">FALSE</span> <span class="keyword">WHERE</span> id = 10;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">DELETE FROM</span> clientes <span class="keyword">WHERE</span> ativo = <span class="function">FALSE</span>;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">TRUNCATE TABLE</span> clientes;
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-search"></i> DQL - Data Query Language</h5>
+                    <p>Comandos para consultar dados das tabelas.</p>
+                    
+                    <div class="sql-command mt-3">
+                        <span class="keyword">SELECT</span> * <span class="keyword">FROM</span> clientes;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">SELECT</span> nome, email <span class="keyword">FROM</span> clientes <span class="keyword">WHERE</span> ativo = <span class="function">TRUE</span>;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">SELECT</span> categoria, <span class="function">COUNT</span>(*) <span class="keyword">FROM</span> produtos <span class="keyword">GROUP BY</span> categoria;
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">SELECT</span> c.nome, p.nome, v.data<br>
+                        <span class="keyword">FROM</span> clientes c<br>
+                        <span class="keyword">INNER JOIN</span> vendas v <span class="keyword">ON</span> c.id = v.id_cliente<br>
+                        <span class="keyword">INNER JOIN</span> itens_venda iv <span class="keyword">ON</span> v.id = iv.id_venda<br>
+                        <span class="keyword">INNER JOIN</span> produtos p <span class="keyword">ON</span> iv.id_produto = p.id;
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="concept-card p-4">
+                    <h5><i class="bi bi-shield-check"></i> Restrições (Constraints)</h5>
+                    <p>Regras para garantir a integridade dos dados.</p>
+                    
+                    <div class="sql-command mt-3">
+                        <span class="keyword">PRIMARY KEY</span> - Identificador único
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">FOREIGN KEY</span> (id_cliente) <span class="keyword">REFERENCES</span> clientes(id)
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">UNIQUE</span> - Garante que valores não se repitam
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">NOT NULL</span> - Impede valores nulos
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">CHECK</span> (preço > 0) - Validação personalizada
+                    </div>
+                    
+                    <div class="sql-command">
+                        <span class="keyword">DEFAULT</span> <span class="function">CURRENT_TIMESTAMP</span> - Valor padrão
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12 mb-4">
+                <div class="concept-card p-4">
+                    <h5>Exemplo Completo: Criação de Tabelas</h5>
+                    
+                                        <div class="code-example mt-3">
+                                            <h6>Criação das tabelas de um sistema de vendas:</h6>
+                                            <pre><code>-- Tabela de clientes
+                    CREATE TABLE clientes (
+                        id_cliente INT PRIMARY KEY AUTO_INCREMENT,
+                        nome VARCHAR(100) NOT NULL,
+                        cpf VARCHAR(14) UNIQUE NOT NULL,
+                        email VARCHAR(100) UNIQUE,
+                        data_cadastro DATE DEFAULT (CURRENT_DATE)
+                    );
+
+                    -- Tabela de produtos
+                    CREATE TABLE produtos (
+                        id_produto INT PRIMARY KEY AUTO_INCREMENT,
+                        nome VARCHAR(100) NOT NULL,
+                        categoria VARCHAR(50),
+                        preco DECIMAL(10,2) CHECK (preco > 0),
+                        estoque INT DEFAULT 0
+                    );
+
+                    -- Tabela de vendas
+                    CREATE TABLE vendas (
+                        id_venda INT PRIMARY KEY AUTO_INCREMENT,
+                        data_venda DATETIME DEFAULT CURRENT_TIMESTAMP,
+                        id_cliente INT NOT NULL,
+                        total DECIMAL(10,2),
+                        FOREIGN KEY (id_cliente) REFERENCES clientes(id_cliente)
+                    );
+
+                    -- Tabela de itens da venda (resolvendo relacionamento N:N)
+                    CREATE TABLE itens_venda (
+                        id_item INT PRIMARY KEY AUTO_INCREMENT,
+                        id_venda INT NOT NULL,
+                        id_produto INT NOT NULL,
+                        quantidade INT CHECK (quantidade > 0),
+                        preco_unitario DECIMAL(10,2),
+                        FOREIGN KEY (id_venda) REFERENCES vendas(id_venda),
+                        FOREIGN KEY (id_produto) REFERENCES produtos(id_produto)
+                    );</code></pre>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+           </section>
+
+            <!-- NOVA PÁGINA ADICIONADA: Conceitos Detalhados -->
+    <section id="details" class="page-section container mt-4">
+        <h2 class="section-title">Conceitos Detalhados</h2>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="detail-card">
+                    <h6><i class="bi bi-key-fill text-primary"></i> Chave Primária vs Chave Estrangeira</h6>
+                    
+                    <div class="mt-3">
+                        <h6 class="text-primary">Chave Primária (Primary Key - PK)</h6>
+                        <ul>
+                            <li><strong>Definição:</strong> Atributo ou conjunto de atributos que identifica <strong>unicamente</strong> cada registro em uma tabela</li>
+                            <li><strong>Características:</strong>
+                                <ul>
+                                    <li>Não pode conter valores NULL</li>
+                                    <li>Deve ser única para cada registro</li>
+                                    <li>Uma tabela pode ter apenas uma chave primária</li>
+                                    <li>Pode ser simples (um campo) ou composta (vários campos)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Exemplo:</strong> <code>id_cliente INT PRIMARY KEY</code></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-primary">Chave Estrangeira (Foreign Key - FK)</h6>
+                        <ul>
+                            <li><strong>Definição:</strong> Atributo que referencia a chave primária de outra tabela, estabelecendo um relacionamento</li>
+                            <li><strong>Características:</strong>
+                                <ul>
+                                    <li>Pode conter valores NULL (dependendo do relacionamento)</li>
+                                    <li>Pode se repetir (relacionamento 1:N)</li>
+                                    <li>Garante a <strong>integridade referencial</strong></li>
+                                    <li>Impede a criação de "registros órfãos"</li>
+                                </ul>
+                            </li>
+                            <li><strong>Exemplo:</strong> <code>cliente_id INT, FOREIGN KEY (cliente_id) REFERENCES clientes(id)</code></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="detail-card">
+                    <h6><i class="bi bi-arrow-left-right text-success"></i> JOINs em SQL - Tipos e Usos</h6>
+                    
+                    <div class="mt-3">
+                        <h6 class="text-success">INNER JOIN</h6>
+                        <p>Retorna apenas os registros que têm correspondência em <strong>ambas</strong> as tabelas.</p>
+                        <div class="code-example">
+                            <pre><code>SELECT * FROM tabelaA
+INNER JOIN tabelaB ON tabelaA.id = tabelaB.id;</code></pre>
+                        </div>
+                        <p><strong>Uso:</strong> Quando você precisa apenas dos dados que existem nas duas tabelas relacionadas.</p>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-success">LEFT JOIN</h6>
+                        <p>Retorna <strong>todos</strong> os registros da tabela da esquerda e os correspondentes da direita. Se não houver correspondência, retorna NULL.</p>
+                        <div class="code-example">
+                            <pre><code>SELECT * FROM tabelaA
+LEFT JOIN tabelaB ON tabelaA.id = tabelaB.id;</code></pre>
+                        </div>
+                        <p><strong>Uso:</strong> Quando você precisa de todos os registros da primeira tabela, mesmo que não tenham correspondência na segunda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-md-6 mb-4">
+                <div class="detail-card">
+                    <h6><i class="bi bi-filter-square-fill text-warning"></i> Formas Normais (1FN, 2FN, 3FN)</h6>
+                    
+                    <div class="mt-3">
+                        <h6 class="text-warning">Primeira Forma Normal (1FN)</h6>
+                        <ul>
+                            <li><strong>Objetivo:</strong> Eliminar grupos repetidos e atributos multivalorados</li>
+                            <li><strong>Regras:</strong>
+                                <ul>
+                                    <li>Cada coluna deve conter apenas valores atômicos (indivisíveis)</li>
+                                    <li>Não pode haver grupos de colunas repetidos</li>
+                                    <li>Cada registro deve ser único (sem duplicatas)</li>
+                                </ul>
+                            </li>
+                            <li><strong>Exemplo de violação:</strong> Coluna "Telefones" com valores "1111-1111, 2222-2222"</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-warning">Segunda Forma Normal (2FN)</h6>
+                        <ul>
+                            <li><strong>Pré-requisito:</strong> A tabela já deve estar na 1FN</li>
+                            <li><strong>Objetivo:</strong> Eliminar dependências parciais</li>
+                            <li><strong>Regra:</strong> Todos os atributos não-chave devem depender <strong>totalmente</strong> da chave primária</li>
+                            <li><strong>Exemplo de violação:</strong> Em uma tabela Venda(id_venda, id_produto, nome_produto, quantidade), o nome_produto depende apenas de id_produto, não da chave composta</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-warning">Terceira Forma Normal (3FN)</h6>
+                        <ul>
+                            <li><strong>Pré-requisito:</strong> A tabela já deve estar na 2FN</li>
+                            <li><strong>Objetivo:</strong> Eliminar dependências transitivas</li>
+                            <li><strong>Regra:</strong> Nenhum atributo não-chave deve depender de outro atributo não-chave. Todos devem depender apenas da chave primária</li>
+                            <li><strong>Exemplo de violação:</strong> Em uma tabela Funcionario(id, nome, id_departamento, nome_departamento), nome_departamento depende de id_departamento, não diretamente da chave primária id</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="col-md-6 mb-4">
+                <div class="detail-card">
+                    <h6><i class="bi bi-diagram-3-fill text-info"></i> Tipos de Relacionamento</h6>
+                    
+                    <div class="mt-3">
+                        <h6 class="text-info">Relacionamento 1:1 (Um para Um)</h6>
+                        <ul>
+                            <li><strong>Definição:</strong> Cada registro de uma tabela está relacionado a no máximo um registro de outra tabela</li>
+                            <li><strong>Exemplo:</strong> Pessoa ↔ CPF (cada pessoa tem um CPF e cada CPF pertence a uma pessoa)</li>
+                            <li><strong>Implementação:</strong> Chave estrangeira em uma das tabelas (geralmente com restrição UNIQUE)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-info">Relacionamento 1:N (Um para Muitos)</h6>
+                        <ul>
+                            <li><strong>Definição:</strong> Um registro de uma tabela pode estar relacionado a vários registros de outra tabela</li>
+                            <li><strong>Exemplo:</strong> Departamento ↔ Funcionários (um departamento tem muitos funcionários, mas cada funcionário pertence a apenas um departamento)</li>
+                            <li><strong>Implementação:</strong> Chave estrangeira na tabela do lado "N" (muitos)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="mt-4">
+                        <h6 class="text-info">Relacionamento N:N (Muitos para Muitos)</h6>
+                        <ul>
+                            <li><strong>Definição:</strong> Vários registros de uma tabela podem estar relacionados a vários registros de outra tabela</li>
+                            <li><strong>Exemplo:</strong> Alunos ↔ Disciplinas (um aluno pode cursar várias disciplinas e uma disciplina pode ter vários alunos)</li>
+                            <li><strong>Implementação:</strong> Requer uma <strong>tabela associativa</strong> (tabela de junção) que contém as chaves estrangeiras de ambas as tabelas</li>
+                            <li><strong>Exemplo de tabela associativa:</strong> Matrícula(id_aluno, id_disciplina, data_matricula, nota)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row">
+            <div class="col-12 mb-4">
+                <div class="detail-card">
+                    <h6><i class="bi bi-terminal-fill text-danger"></i> Comandos DDL e DML do MySQL</h6>
+                    
+                    <div class="row mt-3">
+                        <div class="col-md-6">
+                            <h6 class="text-danger">DDL - Data Definition Language</h6>
+                            <p><strong>Função:</strong> Definir a estrutura do banco de dados</p>
+                            
+                            <div class="mt-3">
+                                <h6>CREATE</h6>
+                                <p>Cria objetos no banco (tabelas, índices, views, etc.)</p>
+                                <div class="code-example">
+                                    <pre><code>CREATE TABLE clientes (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE
+);</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-3">
+                                <h6>ALTER</h6>
+                                <p>Modifica a estrutura de objetos existentes</p>
+                                <div class="code-example">
+                                    <pre><code>ALTER TABLE clientes 
+ADD COLUMN telefone VARCHAR(15);</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="col-md-6">
+                            <h6 class="text-danger">DML - Data Manipulation Language</h6>
+                            <p><strong>Função:</strong> Manipular dados dentro das tabelas</p>
+                            
+                            <div class="mt-3">
+                                <h6>INSERT</h6>
+                                <p>Adiciona novos registros a uma tabela</p>
+                                <div class="code-example">
+                                    <pre><code>INSERT INTO clientes (nome, email) 
+VALUES ('Maria Silva', 'maria@email.com');</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-3">
+                                <h6>UPDATE</h6>
+                                <p>Modifica dados existentes em uma tabela</p>
+                                <div class="code-example">
+                                    <pre><code>UPDATE clientes 
+SET email = 'novo_email@email.com'
+WHERE id = 1;</code></pre>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Página de Flashcards -->
+    <section id="flashcards" class="page-section container mt-4">
+        <h2 class="section-title">Flashcards de Revisão</h2>
+        
+        <div class="row">
+            <div class="col-md-8 offset-md-2">
+                <div class="progress-container">
+                    <div class="d-flex justify-content-between mb-2">
+                        <span>Progresso</span>
+                        <span id="current-card">1</span> / <span id="total-cards">10</span>
+                    </div>
+                    <div class="progress">
+                        <div id="progress-bar" class="progress-bar bg-success" role="progressbar" style="width: 10%"></div>
+                    </div>
+                </div>
+                
+                <div class="flashcard-container">
+                    <div id="flashcard" class="flashcard">
+                        <div class="flashcard-front">
+                            <div class="flashcard-icon">
+                                <i class="bi bi-question-circle"></i>
+                            </div>
+                            <div id="question" class="flashcard-question">
+                                Carregando pergunta...
+                            </div>
+                            <p class="mt-3">Clique no cartão para ver a resposta</p>
+                        </div>
+                        <div class="flashcard-back">
+                            <div class="flashcard-icon">
+                                <i class="bi bi-lightbulb"></i>
+                            </div>
+                            <div id="answer" class="flashcard-answer">
+                                Carregando resposta...
+                            </div>
+                            <p class="mt-3">Clique novamente para voltar à pergunta</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="controls">
+                    <button id="prev-btn" class="btn btn-custom">
+                        <i class="bi bi-arrow-left"></i> Anterior
+                    </button>
+                    <button id="flip-btn" class="btn btn-custom">
+                        <i class="bi bi-arrow-repeat"></i> Virar Cartão
+                    </button>
+                    <button id="next-btn" class="btn btn-custom">
+                        Próximo <i class="bi bi-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <div class="text-center mt-4">
+                    <button id="shuffle-btn" class="btn btn-outline-secondary me-2">
+                        <i class="bi bi-shuffle"></i> Embaralhar
+                    </button>
+                    <button id="reset-btn" class="btn btn-outline-secondary">
+                        <i class="bi bi-arrow-clockwise"></i> Reiniciar
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="row mt-5">
+            <div class="col-12">
+                <div class="concept-card p-4">
+                    <h5 class="text-center">Lista de Flashcards</h5>
+                    <div id="flashcard-list" class="row mt-3">
+                        <!-- Lista de flashcards será gerada dinamicamente -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer mt-5">
+            <div class="text-center">
+                <p>&copy; 2025 Revisão BD - Todos os direitos reservados</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="/script.js"></script>
+</body>
+</html>
